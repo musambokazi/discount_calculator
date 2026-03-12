@@ -1,6 +1,5 @@
 # discount_calculator
-Gemini said
-Since you're learning to program, understanding the logic before writing the code is the best way to build a solid foundation. Think of a discount calculator as a simple decision-making machine.
+
 
 Here is the step-by-step logic and the Python concepts you'll need to put it together.
 
